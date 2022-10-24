@@ -1,4 +1,4 @@
 ### Home
 
-### [Documento de Arquitectura](Documento de Arquitectura)
-### [Documento de Pruebas](Documento de Pruebas)
+### [Documento de Arquitectura](https://github.com/jgutierrez9891/audioConverter/wiki/Documento-de-Arquitectura)
+### [Documento de Pruebas](https://github.com/jgutierrez9891/audioConverter/wiki/Documento-de-Pruebas)
