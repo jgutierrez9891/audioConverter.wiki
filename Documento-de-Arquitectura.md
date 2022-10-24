@@ -1,4 +1,4 @@
 # Documento de Arquitectura
 
 ### Link: 
-[Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Escenario%20y%20Pruebas%20de%20Estr%C3%A9s%20API%20REST%20y%20Batch.pdf)
+[Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Proyecto%201%20entrega%201%20-%20Arquitectura%2C%20conclusiones%20y%20consideraciones.pdf)
