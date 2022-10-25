@@ -3,20 +3,20 @@ audioConverter es una solución construida en Python que permite a los usuarios 
 
 En este espacio se encuentra la documentación relacionada a la primera entrega:
 
-* Documentación de arquitectura de la aplicación
-> Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf
+# Documentación de arquitectura de la aplicación
+## Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf
 ### Link: 
 [Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Proyecto%201%20entrega%201%20-%20Arquitectura%2C%20conclusiones%20y%20consideraciones.pdf)
 
-* Documentación de pruebas
-> Escenario y Pruebas de stress API Rest y Batch
-## Link:
+# Documentación de pruebas
+## Escenario y Pruebas de stress API Rest y Batch
+### Link:
 [Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Escenario%20y%20Pruebas%20de%20Estr%C3%A9s%20API%20REST%20y%20Batch.pdf)
 
-> Plan de pruebas
-## Link:
+## Plan de pruebas
+### Link:
 [Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Plan%20de%20pruebas.pdf)
 
-* Video de sustentación de la entrega
-## Link:
+# Video de sustentación de la entrega
+### Link:
 [Video](https://uniandes-my.sharepoint.com/personal/d_chala_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fd%5Fchala%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20de%20sustentaci%C3%B3n%20%2D%20Entrega%201%2D20221024%5F192327%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&ga=1)
