@@ -4,5 +4,10 @@ audioConverter es una solución construida en Python que permite a los usuarios 
 En este espacio se encuentra la documentación relacionada a la primera entrega:
 
 * Documentación de arquitectura de la aplicación
+> Proyecto 1 entrega 1 - Arquitectura, conclusiones y consideraciones.pdf
+
 * Documentación de pruebas
+> Escenario y Pruebas de stress API Rest y Batch
+> Plan de pruebas
+
 * Video de sustentación de la entrega
