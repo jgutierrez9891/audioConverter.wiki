@@ -4,4 +4,4 @@
 
 # Plan de pruebas
 ## Link:
-[Documento](https://https://github.com/jgutierrez9891/audioConverter/blob/develop/Plan%20de%20pruebas.pdf)
+[Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Plan%20de%20pruebas.pdf)
