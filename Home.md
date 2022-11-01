@@ -22,5 +22,8 @@ En este espacio se encuentra la documentación relacionada a la primera entrega:
 [Documento](https://github.com/jgutierrez9891/audioConverter/blob/develop/Plan%20de%20pruebas.pdf)
 
 # Video de sustentación de la entrega
-### Link:
+### Entrega 1:
 [Video](https://uniandes-my.sharepoint.com/personal/d_chala_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fd%5Fchala%5Funiandes%5Fedu%5Fco%2FDocuments%2FGrabaciones%2FReuni%C3%B3n%20de%20sustentaci%C3%B3n%20%2D%20Entrega%201%2D20221024%5F192327%2DGrabaci%C3%B3n%20de%20la%20reuni%C3%B3n%2Emp4&ga=1)
+
+### Entrega 2:
+[Video](https://uniandes-my.sharepoint.com/:v:/r/personal/je_suarezg1_uniandes_edu_co/Documents/Grabaciones/Llamada%20con%20Carlos%20y%202%20más-20221031_220922-Grabación%20de%20la%20reunión.mp4?csf=1&web=1&e=kWtUWP)
