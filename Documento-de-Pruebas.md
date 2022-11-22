@@ -12,7 +12,7 @@
 ## Link:
 [Version entrega semana 2](https://github.com/jgutierrez9891/audioConverter/blob/develop/Plan%20de%20pruebas.pdf)
 
-[Version entrega semana 3]()
+[Version entrega semana 3](https://github.com/jgutierrez9891/audioConverter/files/10061695/Plan.de.pruebas.-.entrega.semana.3.pdf)
 
 [Version entrega semana 5](https://github.com/jgutierrez9891/audioConverter/files/10008112/Plan.de.pruebas.-.entrega.semana.5.pdf)
 
