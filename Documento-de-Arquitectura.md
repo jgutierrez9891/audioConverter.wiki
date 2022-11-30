@@ -9,4 +9,4 @@
 
 [Version entrega - semana 6](https://github.com/jgutierrez9891/audioConverter/files/10062499/Arquitectura.conclusiones.y.consideraciones.pdf)
 
-[Version entrega - semana 7 - PENDIENTE](https://github.com/jgutierrez9891/audioConverter/files/10062499/Arquitectura.conclusiones.y.consideraciones.pdf)
+[Version entrega - semana 8]()
