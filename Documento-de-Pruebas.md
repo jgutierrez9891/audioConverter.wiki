@@ -21,7 +21,8 @@
 
 [Version entrega semana 6](https://github.com/jgutierrez9891/audioConverter/files/10061678/Plan.de.pruebas.-.entrega.semana.6.pdf)
 
-[Version entrega semana 8](https://github.com/jgutierrez9891/audioConverter/files/10061678/Plan.de.pruebas.-.entrega.semana.6.pdf)
+[Version entrega semana 8](https://github.com/jgutierrez9891/audioConverter/files/10129035/Plan.de.pruebas.-.entrega.semana.8.pdf)
+
 
 
 # Documentación de Postman
